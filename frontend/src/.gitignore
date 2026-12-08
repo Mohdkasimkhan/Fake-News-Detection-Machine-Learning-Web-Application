@@ -1,0 +1,28 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+# Backend environment secrets
+backend/.env

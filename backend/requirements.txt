@@ -3,7 +3,7 @@ Flask-Cors
 Flask-JWT-Extended
 python-dotenv
 pymongo
-scikit-learn
+scikit-learn==1.6.1
 pandas
 joblib
 google-genai

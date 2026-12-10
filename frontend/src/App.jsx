@@ -203,7 +203,7 @@ const activityData = Object.values(
 
     try {
       const response = await fetch(
-        API_BASE_URL + "/api/fact-check",
+        API_BASE_URL + "/fact-check",
         {
           method: 'POST',
           headers: {

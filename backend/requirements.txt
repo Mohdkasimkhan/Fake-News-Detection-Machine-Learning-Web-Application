@@ -1,0 +1,14 @@
+Flask
+Flask-Cors
+Flask-JWT-Extended
+python-dotenv
+pymongo
+scikit-learn
+pandas
+joblib
+google-genai
+tavily-python
+trafilatura
+vaderSentiment
+requests
+gunicorn

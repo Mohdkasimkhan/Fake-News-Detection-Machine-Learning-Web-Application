@@ -25,7 +25,16 @@ BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
 
 app = Flask(__name__)
-CORS(app)
+CORS(
+    app,
+    resources={
+        r"/*": {
+            "origins": [
+                "https://truthlens-ai-git-main-kasim-khan.vercel.app"
+            ]
+        }
+    }
+)
 
 # JWT Configuration
 jwt_secret = os.getenv("JWT_SECRET_KEY")

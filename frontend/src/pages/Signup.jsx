@@ -1,4 +1,4 @@
-
+import API_BASE_URL from "../config";
 import { useState } from "react";
 
 function Signup({ onSignupSuccess, onSwitchToLogin }) {
@@ -17,7 +17,7 @@ function Signup({ onSignupSuccess, onSwitchToLogin }) {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/auth/signup",
+        API_BASE_URL + "/api/auth/signup",
         {
           method: "POST",
           headers: {

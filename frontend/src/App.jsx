@@ -1,4 +1,4 @@
-
+import API_BASE_URL from "./config";
 import { useState } from 'react'
 import './App.css'
 import Login from './pages/Login'
@@ -89,7 +89,7 @@ const [sentimentError, setSentimentError] = useState('')
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/api/history',
+       API_BASE_URL + "/api/history",
         {
           headers: {
             Authorization: `Bearer ${sessionStorage.getItem('access_token')}`,
@@ -163,7 +163,7 @@ const activityData = Object.values(
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/predict',
+        API_BASE_URL + "/api/analyze",
         {
           method: 'POST',
           headers: {
@@ -203,7 +203,7 @@ const activityData = Object.values(
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/fact-check',
+        API_BASE_URL + "/api/fact-check",
         {
           method: 'POST',
           headers: {
@@ -245,7 +245,8 @@ const activityData = Object.values(
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/extract-url',
+        	API_BASE_URL + "/extract-url",
+        
         {
           method: 'POST',
           headers: {
@@ -310,7 +311,7 @@ const analyzeSentiment = async () => {
   try {
     const token = sessionStorage.getItem("access_token")
 
-    const response = await fetch("http://127.0.0.1:5000/sentiment", {
+    const response = await fetch(API_BASE_URL + "/sentiment", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

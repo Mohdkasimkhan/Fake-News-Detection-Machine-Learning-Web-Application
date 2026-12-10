@@ -163,7 +163,7 @@ const activityData = Object.values(
 
     try {
       const response = await fetch(
-        API_BASE_URL + "/api/analyze",
+      API_BASE_URL + "/predict",
         {
           method: 'POST',
           headers: {
